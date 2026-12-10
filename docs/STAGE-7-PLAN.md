@@ -17,6 +17,7 @@
 > **Update 6.14 (23 Nov 2026):** **Phase C C-gate approved by the owner** (§16.14). PR #10 open. **Phases D–H remain unauthorised.**
 > **Update 6.15 (23 Nov 2026):** owner Day 0 answers and decisions recorded (O27 accepted; G12 to be built; A13 profile-placeholder decision with narrow scope; 10 launch articles). See [`stage-7/DAY-0-READINESS.md`](stage-7/DAY-0-READINESS.md). **Phases D–H remain unauthorised.**
 > **Update 6.16 (23 Nov 2026):** **Release 1.0.1 prepared at the owner's request:** homepage doctor section removed; zip `365d9a2f…`; seed, routes and redirects unchanged; all local suites green (`stage-7/DAY-0-READINESS.md` §7a). Awaiting the owner's review; not yet pushed or tagged. **Phases D–H remain unauthorised.**
+> **Update 6.17 (10 Dec 2026)** adds §16.15: release 1.0.1 merged and tagged; Day 0 inputs and the article review recorded; owner requests a one-day launch on 11 Dec 2026. **Phases D–H remain unauthorised.**
 > Phase A documents: [`PHASE-A-FINDINGS.md`](stage-7/PHASE-A-FINDINGS.md), [`PHASE-A-SERVER-INVESTIGATION.md`](stage-7/PHASE-A-SERVER-INVESTIGATION.md).
 > **Historical note:** Revisions 1–6 (16–17 Nov 2026) and the 17 Nov Phase A audit were **read-only**. While they were prepared:
 > - no pull request was merged, created or changed, and no existing branch was modified;
@@ -1790,3 +1791,17 @@ The §15.8 C items are **decisions, not authorised work**. In particular, no mai
 **C-gate: approved by the owner on 23 Nov 2026**, based on the documented C1–C10 evidence (snapshot `lhsnap-6jevw0v9`, old-snapshot deletion and BitLocker On confirmed). This approval does **not** authorise Phase D, production changes, deletion of the additional backup copies, or merging PR #10; each remains a separate decision.
 
 **Phase D is not authorised** and needs the owner's separate written approval after the C-gate.
+
+### 16.15 Release 1.0.1, articles and the requested launch date: Update 6.17 (10 Dec 2026)
+
+> **What this section records:** progress since the C-gate. The full detail is in [`stage-7/DAY-0-READINESS.md`](stage-7/DAY-0-READINESS.md) §7a, §9 and §10.
+> - **Unchanged:** no production change; Phase D not started.
+
+| Item | Result |
+|---|---|
+| Release 1.0.1 | Homepage doctor section removed; more spacious layout (side margins scale 30–72px); services intro under its heading; statement link under the text; phone blog-strip margin. PR #11 merged (`157c2602`); tag **`v1.0.1`** → `157c2602` (owner); zip `365d9a2fa049482b03bd5bdd1d70eb2a63edf35392c004f4d2527d270d49a802`; seed, routes and redirects unchanged; all local suites green |
+| Day 0 inputs | A1–A8, A14 ✅; O27 accepted; A13 (profile placeholder) decided; G12 Option A (build) approved but not yet built |
+| Articles | 10 articles and 48 images received and reviewed; corrections required (price wording, hours, Maps link, WhatsApp wording, a compliance note, one doctor-choice sentence, bylines and meta sections); doctor to confirm the infographic numbers |
+| Requested launch | One-day launch on Fri 11 Dec 2026; needs the written approval of Phase D, the article corrections, G12 (or a written waiver), the N6 decision, a fresh backup and the Day 1 sheet |
+
+**Phase D is not authorised** and needs the owner's separate written approval.
