@@ -4,7 +4,7 @@
         <a class="hm-header__logo" href="{{@site.url}}/">{{> "components/logo"}}</a>
         <nav class="hm-nav" aria-label="{{t "Navigasi utama"}}">
             {{#foreach @site.navigation}}
-                <a class="{{link_class for=url class="hm-nav__link"}}" href="{{url absolute="true"}}">{{label}}</a>
+                <a class="{{link_class for=url class="hm-nav__link"}}" href="{{this.url}}">{{label}}</a>
             {{/foreach}}
         </nav>
         <div class="hm-header__actions">

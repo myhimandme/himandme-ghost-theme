@@ -15,10 +15,10 @@
     {{#if profile_image}}<img class="hm-art__authorbox-photo" src="{{img_url profile_image size="s"}}" alt="" width="88" height="88" loading="lazy">{{else}}<span class="hm-art__authorbox-photo hm-ph" aria-hidden="true"></span>{{/if}}
     <div class="hm-art__authorbox-text">
         <span class="hm-art__authorbox-label">{{t "TENTANG PENULIS"}}</span>
-        <strong class="hm-art__authorbox-name">{{name}}</strong>
+        <strong class="hm-art__authorbox-name">{{> "article/author-name"}}</strong>
         {{#if @custom.doctor_credentials}}<span class="hm-art__authorbox-cred">{{@custom.doctor_credentials}}</span>{{/if}}
         {{#if bio}}<p class="hm-art__authorbox-bio">{{bio}}</p>{{/if}}
-        <a class="hm-art__authorbox-link hm-hide-mobile" href="{{url}}">{{t "Semua artikel oleh"}} {{name}} →</a>
+        <a class="hm-art__authorbox-link hm-hide-mobile" href="{{url}}">{{t "Semua artikel oleh"}} {{> "article/author-name"}} →</a>
     </div>
 </div>
 {{/primary_author}}

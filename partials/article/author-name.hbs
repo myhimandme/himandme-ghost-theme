@@ -1,0 +1,2 @@
+{{!-- Author name in the end-of-article author box: the theme setting "doctor_full_name" for the doctor's profile
+      (slug dr) when it is filled in, otherwise the staff name (release 1.0.2, owner request). --}}{{#if @custom.doctor_full_name}}{{#match slug "dr"}}{{@custom.doctor_full_name}}{{else}}{{name}}{{/match}}{{else}}{{name}}{{/if}}

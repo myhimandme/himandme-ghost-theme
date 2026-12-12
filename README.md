@@ -92,7 +92,7 @@ Homepage and ED-page section headings and descriptions are **content blocks**: p
 
 The hero label shows the theme setting **`city`** after "KESIHATAN LELAKI" (desktop). If `city` is empty the label shows no city at all, never a blank or placeholder.
 
-Since 1.0.1 the homepage has no doctor card (the `doctor_author_slug` setting was removed with it). The doctor's name and photo still appear on articles and the author page, with the **`doctor_credentials`** setting. The "Dari blog" cards are the three newest articles and never include blocks. Section labels ("/ PERKHIDMATAN"), the hero checklist, the trust strip and the four process steps are fixed theme text in `locales/ms.json`.
+Since 1.0.1 the homepage has no doctor card (the `doctor_author_slug` setting was removed with it). Since 1.0.2 the setting **`doctor_full_name`** (Post group), when filled in, replaces the staff name in the author box at the end of the doctor's articles (staff slug `dr`); the byline at the top keeps the staff name. The doctor's name and photo still appear on articles and the author page, with the **`doctor_credentials`** setting. The "Dari blog" cards are the three newest articles and never include blocks. Section labels ("/ PERKHIDMATAN"), the hero checklist, the trust strip and the four process steps are fixed theme text in `locales/ms.json`.
 
 ### Disfungsi Ereksi page (Stage 4)
 

@@ -25,7 +25,8 @@
 
 /* Feature image (16:7) */
 .hm-art__hero { margin: 0 auto; }
-.hm-art__hero-img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; background: var(--hm-ph-blog); }
+/* 16:9 with the focus near the top (owner decision, 1.0.2): faces are never cut; 16:9 photos show in full */
+.hm-art__hero-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 25%; background: var(--hm-ph-blog); }
 .hm-art__caption { font-size: 13px; color: var(--hm-text-2); padding-top: 10px; }
 
 /* Three columns: contents + share | text | consultation + guides */
@@ -173,7 +174,7 @@
   .hm-art__meta { font-size: 12px; }
   .hm-art__badge { display: flex; padding: 10px 12px; font-size: 12px; }
   .hm-art__hero { padding: 0; }
-  .hm-art__hero-img { aspect-ratio: 39 / 25; }
+  .hm-art__hero-img { aspect-ratio: 16 / 9; }
   .hm-art__caption { padding: 8px var(--hm-gutter-mobile) 0; font-size: 12px; }
   .hm-art__layout { padding-top: 28px; padding-bottom: 40px; }
   .hm-art__main { gap: 20px; }

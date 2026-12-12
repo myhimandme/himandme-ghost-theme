@@ -1,16 +1,16 @@
 # Phase D – Day 0 readiness
 
-> **Status (23 Nov 2026, Update 6.14):** preparation and documentation only. **Phase D is not authorised and has not started.** No production change has been made for Phase D: no theme upload or activation, no import, no routes or redirects, no settings, DNS, Cloudflare or Nginx change.
+> **Status (10 Dec 2026, Update 6.17):** preparation and documentation only. **Phase D is not authorised and has not started.** No production change has been made for Phase D: no theme upload or activation, no import, no routes or redirects, no settings, DNS, Cloudflare or Nginx change. The owner has asked to launch on **Fri 11 Dec 2026** as a one-day launch (§10); that needs the written approval and the conditions in §6.
 > - **Sources of truth:** `docs/STAGE-7-PLAN.md` (§3.6 cut-over sequence D0–H3, §5, §7, §8, §16.8), `docs/STAGE-7-CHECKLIST.md`, [`LAUNCH-PLAN-5-DAY.md`](LAUNCH-PLAN-5-DAY.md), [`PHASE-C-REPORT.md`](PHASE-C-REPORT.md).
 > - **Nothing is waived.** Every item below stays open until it is done, or until the owner decides it explicitly in writing.
 
-## Assessment: **NO-GO for Day 1** (as of 23 Nov 2026)
+## Assessment: **NO-GO for Day 1** (as of 10 Dec 2026)
 
 Day 1 cannot start yet, for these reasons:
-1. **PR #10 is not merged.** The Phase C C-gate was approved on 23 Nov 2026. The snapshot `lhsnap-6jevw0v9`, old-snapshot deletion and BitLocker On are confirmed. Merging PR #10 is a separate decision.
-2. **Phase D has no written approval.**
-3. **Inputs still open:** approval of the meta and topic drafts (A5, A6, §7), the 10 launch articles (A9), and the dates (A10, §8). Business details, Maps link, privacy notice, logo, icons and credentials are ✅ (23 Nov).
-4. **G12 is approved to build but not built yet** (T4; needed before the G-gate). Decisions O27, G12 and A13 are ✅ made.
+1. **Phase D has no written approval** (requested launch: 11 Dec 2026, §10).
+2. **Article corrections are not yet made** (§9: placeholders, price, hours, Maps link, WhatsApp wording, one compliance note, one doctor-choice sentence). Infographic numbers are not yet confirmed by the doctor.
+3. **G12 is approved to build but not built yet** (T4; needed before the G-gate). This session moved to a new machine on 10 Dec, so the local test copy of Ghost must be rebuilt first.
+4. **Also open:** the Day 1 window sheet (S7), the placeholder-checker fix for genuine words such as "ujian darah" (T16), the N6 HSTS decision (T5, overdue since about 25 Nov), and a fresh backup before Day 1 (T17, the Phase C backup is from 23 Nov).
 
 None of these is a technical failure. They are approvals, inputs and decisions. When §6 is fully green, Day 1 is **GO**.
 
@@ -32,20 +32,20 @@ These don't depend on the photoshoot or on missing owner inputs. None of them ch
 | # | Item | What is needed | Plan ref |
 |---|---|---|---|
 | A1 | Business details | ✅ **Confirmed by the owner (23 Nov)**: the 5 Nov details below, unchanged. No end date or extra terms were stated for the First Trial offer | O8–O13, O24 |
-| A2 | Google Maps link | ✅ Supplied (23 Nov): `https://maps.app.goo.gl/D7z4WBSEvZTS9Eyw8`. Set as theme setting `google_maps_url` at D8 | O9 |
+| A2 | Google Maps link | ✅ **Updated by the owner (10 Dec):** `https://share.google/7QN0PzXRBpCnK5JTG` (the clinic's Google listing; replaces the 23 Nov link). Set as theme setting `google_maps_url` at D8 and used in the consultation article. Owner to confirm it opens the listing (this session cannot open Google links) | O9 |
 | A3 | Privacy notice | ✅ **Approved by the owner (23 Nov)**: the BM + English Notis Privasi as supplied | O14 |
 | A4 | Logo | ✅ **Confirmed final (23 Nov)**: the current theme files | O5 |
-| A5 | Meta texts | **Homepage description: owner's own text, approved (23 Nov)** (§7). Homepage title and the `/blog/` title and description: drafts in §7, **awaiting approval**. Applied in Ghost Admin at E5, not in the repository | O15 |
-| A6 | Topic descriptions | Drafts in §7 (23 Nov). **Awaiting approval** (clinical wording to be checked by the doctor). Entered in Ghost Admin at D6 (tags) | O16 |
+| A5 | Meta texts | ✅ **Approved (23 Nov):** homepage description (owner's own text); homepage title and the `/blog/` title and description (drafts in §7). Applied in Ghost Admin at E5 | O15 |
+| A6 | Topic descriptions | ✅ **Approved by the owner (23 Nov)** (drafts in §7). Entered in Ghost Admin at D6 | O16 |
 | A7 | Site icon | ✅ Received (23 Nov): logo mark, PNG, **256 × 256**, transparent background. Uploaded at E6 | O17 |
 | A8 | Social sharing image | ✅ **Replaced by the owner (23 Nov)**: 1200 × 630, WebP, logo + "Kesihatan Lelaki, Keutamaan Kami.", without the ✦ mark of the first version (SHA-256 begins `a4aef2d76197e304`). Uploaded at E6 | O17 |
-| A9 | Articles at launch | **10** (owner, 23 Nov). **Open:** each needs the final text, verified references (no `[Rujukan]`), a feature image (≥ 1600 px, about 16:7) with alt text and caption, author `dr` only, and one topic. **Owner to confirm the 10 are written and reviewed, and supply them.** They are entered in Ghost Admin while private (Days 2–3) and checked in F | O7, O6, O23 |
-| A10 | Dates | **Open: proposal in §8 awaiting the owner's choice.** Outside 06:00–07:30 | O25 |
+| A9 | Articles at launch | **10 articles and 48 images received (10 Dec)** and reviewed (§9). **Open:** the corrections in §9 and the doctor's check of the infographic numbers. Entered in Ghost Admin while private | O7, O6, O23 |
+| A10 | Dates | **Owner request (10 Dec): launch on Fri 11 Dec 2026, as a one-day launch** (§10). Start time open. Outside 06:00–07:30 | O25 |
 | A11 | Content API exposure during the private window | ✅ **Accepted by the owner (23 Nov)** (recommended option) | O27 |
 | A12 | G12 second-author test | ✅ **Option A approved (23 Nov): build and run it** (local only). Not yet built; T4 | G12, plan §16.8 |
 | A13 | Deferred doctor's profile | ✅ **Owner decision (23 Nov): the site may go public with the photo placeholder and without a biography** until the photoshoot. Scope in §3 | — |
 | A14 | Doctor's credentials | ✅ **Confirmed by the owner (23 Nov): "MD (UKM)"**. Set as `doctor_credentials` at D8 | O3 |
-| A15 | PR #10 | Approve the PR #10 merge (the C-gate itself was approved 23 Nov 2026) | Checklist §10 |
+| A15 | PR #10 | ✅ Merged by the owner (23 Nov; `main` = `da21050`) | Checklist §10 |
 | A16 | Phase D | Separate written approval | Plan §9 |
 | A17 | On-server personal-data copies | Approve or decline removing the extra copies left by `ghost backup` (`/var/www/himandme/backup-from-…zip` and `content/data/`). Not required for Day 1 | Phase C report §4 |
 
@@ -86,18 +86,20 @@ The 5 Nov details to confirm for A1:
 | T1 | New snapshot ID for `himandme-pre-launch-2026-11-23` | ✅ **`lhsnap-6jevw0v9`** (owner, 23 Nov) | Done |
 | T2 | Deletion of the old snapshot `lhsnap-fzsuu5vx` (to free the quota) | ✅ **Confirmed by the owner (23 Nov)** | Done |
 | T3 | BitLocker encryption complete and protection status **On** (the drive holding the off-server copies) | ✅ **Confirmed by the owner (23 Nov)** | Done |
-| T4 | G12 second-author local test | **Approved to build (Option A, 23 Nov); not yet built.** Must pass before the G-gate | G-gate |
-| T5 | N6 HSTS observation and review (`max-age=300` now; review due around 25 Nov). Its own maintenance approval; **never inside the D window** | **Pending** | Decision recorded before the G-gate. Not a Day 1 blocker |
+| T4 | G12 second-author local test | **Approved to build (Option A, 23 Nov); not yet built.** The local test copy of Ghost was lost when this session moved machines (10 Dec) and must be rebuilt first. Must pass before the G-gate, unless the owner waives it in writing with the restriction "no second staff author until G12 passes" | G-gate |
+| T5 | N6 HSTS observation and review (`max-age=300` now; review was due around 25 Nov, **not yet recorded**). Its own maintenance approval; **never inside the D window**. Proposed: keep the current setting, review after launch | **Decision pending (owner)** | Before the G-gate |
 | T6 | O28 block ownership: every `#blok` post owned only by `dr` | Enforced at import (D5) and verified by G6 in F and H3 | F-gate |
 | T7 | O30 step 2: block `.md` addresses return 404 after the import | Step 1 ✅ (19 Nov; `llms_enabled` still false in C4). Step 2 runs in F (G6 `llms` group) and H3 | F-gate |
 | T8 | G6 smoke test (`--expect-private` for D2b, cookie for F, anonymous for H3) | Built ✅ (Phase B). Needs the Day 2 environment (§1.4) | D2b / F |
 | T9 | G11 LLM test | Built ✅, 5/5 locally; re-verified by G6 on production | F |
 | T10 | O19: unpublish "Coming soon" and "About" | Approved, **not executed** | During the D window, before D9 |
 | T11 | O20: 4 redirects | Ready (`redirects.yaml`); re-checked against C10 ✅ (the same 4 URLs) | D10 |
-| T12 | Release files | **Release 1.0.1 prepared (23 Nov), awaiting the owner's review:** homepage doctor section removed at the owner's request; zip `365d9a2fa049482b03bd5bdd1d70eb2a63edf35392c004f4d2527d270d49a802` (118 files); seed, routes and redirects checksums **unchanged**. Day 1 uploads 1.0.1 once approved, merged and tagged `v1.0.1`. `v1.0.0` (`cb3d6f74…`, `d2a014e`) stays as is | Before D0 |
+| T12 | Release files | **Release 1.0.2 prepared (12 Dec), awaiting the owner's review:** fixes two issues found in Phase D: (1) every menu link pointed to the homepage (`{{url}}` inside the navigation loop; 7 links in 5 templates); (2) the blog topic bar was cut off at 1280px after the 1.0.1 margins. (3) the article main photo cut off heads at 16:7: now 16:9 with the focus near the top (owner decision, option B; the main photos are supplied as 16:9 versions with the himandme.my badge kept). (4) New setting `doctor_full_name`: the full name in the end-of-article author box for the doctor (owner request; the staff name stays "Dr Imran"). Zip SHA-256 `8567e2904dc3c05a78451c92be637c1ca84549e48300d2af88c12854fe344aaf`; seed, routes and redirects unchanged; all local suites green, plus the new `test/stage7/menu-links.mjs` (19 checks). Replaces 1.0.1 (`v1.0.1` → `157c2602`, zip `365d9a2f…`, which was activated on production on 12 Dec while private) | Upload 1.0.2 before H1 |
 | T13 | O34 long-term mail provider | Deferred (Gmail SMTP works) | After launch, within 30 days |
 | T14 | O38 staff 2FA investigation | Deferred | After launch, within 14 days |
 | T15 | O21 structured data; O22 analytics; O37 cipher review | Open, post-launch | After launch |
+| T16 | Placeholder checker (G5/G6): the word "ujian" is flagged as test content, but the real articles use it correctly ("ujian darah"). Narrow the pattern to real test phrases ("artikel ujian", "gambar ujian", "teks contoh", "dr ujian") | **Open** (scripts only; no theme change) | Before F |
+| T17 | Fresh backup before Day 1 (the Phase C backup is from 23 Nov): new snapshot (the quota is full: replace `himandme-pre-m6-2026-11-19`) and a re-run of `phase-c-backup.sh` | **Recommended; owner decision** | Before D1 |
 
 ## 5. Already satisfied (for reference)
 
@@ -115,12 +117,12 @@ The 5 Nov details to confirm for A1:
 | # | Condition | Status |
 |---|---|---|
 | S1 | C-gate approved by the owner | ☑ 23 Nov 2026 |
-| S2 | PR #10 merged (Phase C scripts and record on `main`) | ☐ |
+| S2 | PR #10 merged (Phase C scripts and record on `main`) | ☑ 23 Nov |
 | S3 | Snapshot ID recorded (`lhsnap-6jevw0v9`); old-snapshot deletion; BitLocker On (T1–T3) | ☑ |
-| S4 | Inputs needed in the window: A1–A10 and A14 | ☐ A1–A4, A7, A8, A14 ✅; **open:** A5, A6 (approval of drafts), A9 (the 10 articles), A10 (dates) |
-| S5 | Decisions A11 (O27), A12 (G12) and A13 (profile) | ☑ All decided 23 Nov (G12 still to be built: T4) |
-| S6 | Day 1 date and start time agreed, outside 06:00–07:30 | ☐ |
-| S7 | Day 1 window sheet ready (§1.3); release checksums re-verified (§1.5) | ☐ |
+| S4 | Inputs needed in the window | ☐ A1–A8, A14 ✅; **open:** A9 article corrections (§9), A10 start time |
+| S5 | Decisions A11 (O27), A12 (G12), A13 (profile); N6 (T5); fresh backup (T17) | ☐ A11–A13 ✅; **open:** T5, T17; G12 still to be built (T4) |
+| S6 | Day 1 date and start time agreed, outside 06:00–07:30 | ☐ Date requested: 11 Dec; start time open |
+| S7 | Day 1 window sheet ready (§1.3); release checksums re-verified (§1.5); placeholder-checker fix (T16) | ☐ |
 | S8 | **Written approval of Phase D** | ☐ |
 
 **Recommendation:** NO-GO until S1–S8 are all ticked. Then GO.
@@ -166,7 +168,7 @@ The ED page and Notis Privasi already have approved meta texts in the launch see
 | Effect on Phase D | D8 no longer sets `doctor_author_slug` and no longer checks a homepage card. The doctor's name and "MD (UKM)" are checked on an article and the author page instead. 13 theme settings (was 14) |
 | Status | PR #11 (`stage-7-release` → `main`), awaiting the owner's review. Tag `v1.0.1` after approval |
 
-## 8. Proposed dates (A10), awaiting the owner's choice
+## 8. Proposed dates (A10), superseded by §10
 
 **What the days are:**
 - **Day 1:** about 2–3 hours at the computer, logged into Ghost Admin, while I guide step by step. The site goes **private** and the new theme and content are installed.
@@ -182,3 +184,41 @@ The ED page and Notis Privasi already have approved meta texts in the launch see
 | **Day 4** (public launch) | **Mon 30 Nov, 10:00**: a clinic day, so WhatsApp enquiries can be answered |
 
 The proposal depends on the 10 articles being ready by Day 2, and on the merge of PR #10, the G12 result and written approval of Phase D before Day 1.
+
+## 9. Article review (10 Dec 2026)
+
+**Received:** `Artikel_FINAL_v2_dengan_imej_checked.zip`: 10 Word articles (about 1,400–3,100 words each) and 48 images. Reviewed read-only; **no article file was changed** (all 58 files verified identical to the upload).
+
+**Overall:** well structured (question headings, short answer, FAQ, "Bila perlu berjumpa doktor"); references are real sources (NHS, Mayo Clinic, AUA, EAU, KKM CPGs, NHMS 2023, NPRA, peer-reviewed studies); careful tone. Every image has an alt text, written in the articles as `[ALT TEKS: …]` notes.
+
+**Corrections required before publishing** (owner decisions, 10 Dec):
+
+| # | Issue | Article(s) | Correction |
+|---|---|---|---|
+| 1 | Shockwave cost "RM4000–RM6000" | Shockwave | Owner: RM450 is the à la carte price per session; RM4,000–6,000 is the **package** of 7–10 sessions of Shockwave Therapy and Kegel EMS together. Reword so both are stated |
+| 2 | Hours "10pagi-7mlm" | First consultation | **Isnin – Sabtu, 10 pagi – 6 petang**, by appointment only |
+| 3 | Maps link `…RVDyWiaa6mqEwr4u6` | First consultation | Use the listing link `https://share.google/7QN0PzXRBpCnK5JTG` |
+| 4 | "Konsultasi WhatsApp" with the doctor, including "rawatan tanpa perlu hadir secara fizikal" (9 sentences) | ED guide, Diabetes, Anxiety, Kegel, Shockwave | Owner: WhatsApp is for **booking and brief questions only**; a doctor cannot ethically consult online. Booking mentions stay |
+| 5 | Leftover note "[SEMAK PEMATUHAN: lesen/pendaftaran premis & iklan]" | Diabetes | Owner: the check has been done; delete the note |
+| 6 | "anda boleh memilih untuk berjumpa doktor lelaki" | Testosterone | Owner: one doctor (male), no choice; reword |
+| 7 | Byline line with `[PAUTAN: URL HALAMAN BIO DOKTOR]`, `[TARIKH]` (and `[NAMA PENULIS]`, `[NAMA DOKTOR]`, `[KELAYAKAN]`, `[NOMBOR MMC]` in two articles) | All | Do not paste: the theme shows the author, credentials and date |
+| 8 | "Meta Data" sections; "Kandungan" list (ED guide) | All / ED guide | Do not paste as text: meta goes into Ghost's SEO fields; the theme builds "Dalam artikel ini" from the headings |
+
+**For the doctor to confirm:** every number in the text and infographics against its source (e.g. 52% aged 40–70, 66.3%, 15.6%, 3.6 juta, 2–3 IIEF points, 10–15% testosterone fall), and two statements: "kebimbangan prestasi boleh sembuh sepenuhnya? Ya, dalam banyak kes" (Anxiety FAQ) and the Shockwave opening about tongkat ali and ED pills.
+
+**Images:** all 1200 × 800 JPEG with the himandme.my mark; consistent illustrated style. The article main photo is shown at 16:7 on desktop (top and bottom trimmed) and up to 1280px wide, so slightly soft on large screens (1600px+ ideal later). **Kegel article: use `kerusi-kegel-ems-otot-lantai-pelvis.jpg` as the main photo** (the first image is an infographic whose text would be cut). The WhatsApp image in the first-consultation article should show a booking, consistent with correction 4.
+
+## 10. Requested one-day launch: Fri 11 Dec 2026 (owner request, 10 Dec)
+
+**Not yet authorised.** It needs the written approval of Phase D (S8) and the conditions in §6. Example timeline (start time to be agreed):
+
+| Time | Step | Site shows |
+|---|---|---|
+| 09:30 | Fresh backup (T17): snapshot, then `phase-c-backup.sh` | Old site |
+| 10:00 | D1–D10 and E: private mode on, checks, import, theme 1.0.1, settings, routes, redirects | Private page |
+| 12:30 | F: smoke test with the private-site cookie (owner's WSL), §7 checks, visual review | Private |
+| 13:30 | Paste the 10 corrected articles | Private |
+| 16:30 | F re-check with the articles; G: owner's written "launch approved" | Private |
+| 17:00 | H1–H3: private mode off, public checks | **New website** |
+
+If any check fails, the site stays private and the work continues the next day. It is never made public half-done. The +24 h check and the 48 h sign-off follow as planned.
