@@ -18,6 +18,7 @@
 > **Update 6.15 (23 Nov 2026):** owner Day 0 answers and decisions recorded (O27 accepted; G12 to be built; A13 profile-placeholder decision with narrow scope; 10 launch articles). See [`stage-7/DAY-0-READINESS.md`](stage-7/DAY-0-READINESS.md). **Phases D–H remain unauthorised.**
 > **Update 6.16 (23 Nov 2026):** **Release 1.0.1 prepared at the owner's request:** homepage doctor section removed; zip `365d9a2f…`; seed, routes and redirects unchanged; all local suites green (`stage-7/DAY-0-READINESS.md` §7a). Awaiting the owner's review; not yet pushed or tagged. **Phases D–H remain unauthorised.**
 > **Update 6.17 (10 Dec 2026)** adds §16.15: release 1.0.1 merged and tagged; Day 0 inputs and the article review recorded; owner requests a one-day launch on 11 Dec 2026. **Phases D–H remain unauthorised.**
+> **Update 6.18 (12 Dec 2026):** Phase D approved (11 Dec) and in progress while private; release 1.0.2 prepared (menu links, topic bar). See `stage-7/DAY-0-READINESS.md` T12.
 > Phase A documents: [`PHASE-A-FINDINGS.md`](stage-7/PHASE-A-FINDINGS.md), [`PHASE-A-SERVER-INVESTIGATION.md`](stage-7/PHASE-A-SERVER-INVESTIGATION.md).
 > **Historical note:** Revisions 1–6 (16–17 Nov 2026) and the 17 Nov Phase A audit were **read-only**. While they were prepared:
 > - no pull request was merged, created or changed, and no existing branch was modified;

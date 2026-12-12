@@ -94,7 +94,7 @@ The 5 Nov details to confirm for A1:
 | T9 | G11 LLM test | Built ✅, 5/5 locally; re-verified by G6 on production | F |
 | T10 | O19: unpublish "Coming soon" and "About" | Approved, **not executed** | During the D window, before D9 |
 | T11 | O20: 4 redirects | Ready (`redirects.yaml`); re-checked against C10 ✅ (the same 4 URLs) | D10 |
-| T12 | Release files | ✅ **Release 1.0.1 final:** PR #11 merged (`157c2602`), tag **`v1.0.1`** → `157c2602f4a24e5dc591752facb27d677881f4a5`, published by the owner (23 Nov). Zip SHA-256 `365d9a2fa049482b03bd5bdd1d70eb2a63edf35392c004f4d2527d270d49a802` (verified by rebuilding from the tag); seed, routes and redirects unchanged. Day 1 uploads 1.0.1 | Re-checked at D0 |
+| T12 | Release files | **Release 1.0.2 prepared (12 Dec), awaiting the owner's review:** fixes two issues found in Phase D: (1) every menu link pointed to the homepage (`{{url}}` inside the navigation loop; 7 links in 5 templates); (2) the blog topic bar was cut off at 1280px after the 1.0.1 margins. Zip SHA-256 `c5ee40719280f23b5ed9d1726910319d6ed8b0be7085b9e2537a7d27a937f601`; seed, routes and redirects unchanged; all local suites green, plus the new `test/stage7/menu-links.mjs` (19 checks). Replaces 1.0.1 (`v1.0.1` → `157c2602`, zip `365d9a2f…`, which was activated on production on 12 Dec while private) | Upload 1.0.2 before H1 |
 | T13 | O34 long-term mail provider | Deferred (Gmail SMTP works) | After launch, within 30 days |
 | T14 | O38 staff 2FA investigation | Deferred | After launch, within 14 days |
 | T15 | O21 structured data; O22 analytics; O37 cipher review | Open, post-launch | After launch |
