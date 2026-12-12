@@ -6,7 +6,7 @@
             {{> "components/logo"}}
             {{#if links}}
                 <span class="hm-bfooter__links">
-                    {{#foreach @site.navigation}}<a href="{{url absolute="true"}}">{{label}}</a>{{/foreach}}
+                    {{#foreach @site.navigation}}<a href="{{this.url}}">{{label}}</a>{{/foreach}}
                     <a href="{{@site.url}}/notis-privasi/">{{t "Notis Privasi"}}</a>
                 </span>
             {{/if}}

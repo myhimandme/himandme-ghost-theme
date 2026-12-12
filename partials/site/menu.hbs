@@ -9,7 +9,7 @@
     </div>
     <nav class="hm-menu__nav" aria-label="{{t "Navigasi utama"}}">
         {{#foreach @site.navigation}}
-            <a class="{{link_class for=url class="hm-menu__link"}}" href="{{url absolute="true"}}">{{label}}</a>
+            <a class="{{link_class for=url class="hm-menu__link"}}" href="{{this.url}}">{{label}}</a>
         {{/foreach}}
     </nav>
     {{#if categories}}
@@ -17,7 +17,7 @@
         <nav class="hm-menu__cats" aria-label="{{t "Kategori"}}">
             <a class="{{link_class for="/blog/" class="hm-menu__cat"}}" href="{{@site.url}}/blog/">{{t "Semua"}}</a>
             {{#foreach @site.secondary_navigation}}
-                <a class="{{link_class for=url class="hm-menu__cat"}}" href="{{url absolute="true"}}">{{label}}</a>
+                <a class="{{link_class for=url class="hm-menu__cat"}}" href="{{this.url}}">{{label}}</a>
             {{/foreach}}
         </nav>
     {{/if}}

@@ -19,7 +19,7 @@
         <nav class="hm-cats" aria-label="{{t "Kategori"}}">
             <a class="{{link_class for="/blog/" class="hm-cats__link"}}" href="{{@site.url}}/blog/">{{t "Semua"}}</a>
             {{#foreach @site.secondary_navigation}}
-                <a class="{{link_class for=url class="hm-cats__link"}}" href="{{url absolute="true"}}">{{> "site/cat-label"}}</a>
+                <a class="{{link_class for=url class="hm-cats__link"}}" href="{{this.url}}">{{> "site/cat-label"}}</a>
             {{/foreach}}
         </nav>
     </div>

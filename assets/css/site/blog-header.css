@@ -40,8 +40,11 @@
   .hm-bheader__title-sm { display: block; text-align: center; font-size: 22px; padding-bottom: 12px; color: var(--hm-charcoal); text-decoration: none; }
 }
 .hm-cats__short { display: none; }
-@media (max-width: 599px) {
-  /* Phones: approved short labels; the full name stays available to screen readers */
+/* Short labels below 1280px (phones, tablets, small laptops), so the whole bar fits in one row; from 1280px the
+   full labels with slightly tighter spacing (release 1.0.2: the wider page margins of 1.0.1 left 1152px at 1280px). */
+@media (min-width: 600px) and (max-width: 1439px) { .hm-cats { gap: 22px; } }
+@media (max-width: 1279px) {
+  /* Approved short labels; the full name stays available to screen readers */
   .hm-cats__short { display: inline; }
   .hm-cats__full { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 }
