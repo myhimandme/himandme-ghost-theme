@@ -1,7 +1,7 @@
 {
   "name": "himandme-ghost-theme",
   "description": "Custom Ghost theme for Him & Me (himandme.my): clinical-inspired main site and editorial blog.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "license": "UNLICENSED",
   "author": {
@@ -129,7 +129,7 @@
         "type": "text",
         "default": "",
         "group": "post",
-        "description": "Full name in the author box at the end of articles (staff slug dr). Empty = staff name."
+        "description": "Full name in the article author box and on the author page (staff slug dr). Empty = staff name."
       },
       "doctor_credentials": {
         "type": "text",

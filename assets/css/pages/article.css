@@ -140,7 +140,6 @@
 .hm-related__inner { padding-top: 72px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 32px; }
 .hm-related__title { font-size: 38px; font-weight: 500; border-bottom: 3px solid var(--hm-charcoal); padding-bottom: 14px; color: var(--hm-charcoal); }
 .hm-related__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px; }
-.hm-card--related .hm-card__img { height: 220px; }
 .hm-card--related .hm-card__title { font-size: 25px; line-height: 1.18; }
 
 /* Article header search (desktop): the icon opens the shared search panel over the header row */
