@@ -10,7 +10,10 @@ import { join } from 'node:path';
 
 export const PATTERNS = [
   { id: 'bracket-placeholder', re: /(?<![\w\])}.'"$])\[[A-Z][^\]\n<>{}]{1,100}\]/g },
-  { id: 'test-word-ujian', re: /\bujian\b/gi },
+  // "ujian" as a TEST MARKER only (T16): artikel-ujian-01, "Artikel Ujian 1", "Staf Kedua Ujian", "ujian susun"…
+  // Medical text ("ujian darah", "kos ujian", …-ujian-darah.jpg) is not flagged. Checked against every
+  // test fixture line the old /\bujian\b/ caught (all still caught) and the 10 launch articles (none flagged).
+  { id: 'test-word-ujian', re: /\w-ujian\b(?!-(?:darah|testosteron|makmal|hba1c)\b)|\bujian-(?!(?:darah|testosteron|makmal|hba1c)\b)\w|\b(?:artikel|kandungan|ringkasan|deskripsi|biodata|gambar|imej|teks|tajuk|post|halaman|blok|topik|tag|staf|penulis|nama|contoh)\s+(?:\w+\s+)?ujian\b|\bujian\s+(?:\d|susun|tempatan|doktor|sahaja|ringkas)/gi },
   { id: 'teks-contoh', re: /teks contoh/gi },
   { id: 'gambar-ujian', re: /gambar ujian/gi },
   { id: 'dr-ujian', re: /dr\.?\s*ujian/gi },
