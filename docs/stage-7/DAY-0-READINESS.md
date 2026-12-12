@@ -139,7 +139,7 @@ These use only already-approved copy, make no treatment or outcome claims, and c
 |---|---|---|---|
 | Homepage (Settings → General → Meta data) | Title | Him & Me Mens Health Setiawangsa \| Kesihatan Lelaki | 51 |
 | | Description | ✅ **Owner's text (23 Nov):** Utamakan kesihatan anda bersama Him & Me. Terokai perkhidmatan kesihatan lelaki dan dapatkan konsultasi profesional. Buat temu janji hari ini. | 142 |
-| `/blog/` (page `jurnal` → meta) | Title | Jurnal Kesihatan Lelaki \| Him & Me | 34 |
+| `/blog/` (page `jurnal` → meta) | Title | Blog Kesihatan Lelaki — Him & Me (renamed from "Jurnal" by the owner, 12 Dec; 1.0.3) | 32 |
 | | Description | Artikel pendidikan tentang kesihatan lelaki: disfungsi ereksi, hormon, kesihatan pelvis, hubungan dan gaya hidup, ditulis dalam bahasa yang mudah. | 146 |
 
 The ED page and Notis Privasi already have approved meta texts in the launch seed (unchanged).

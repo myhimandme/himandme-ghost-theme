@@ -7,7 +7,7 @@
                 {{> "icons/menu" short=true}}<span class="hm-visually-hidden">{{t "Buka menu"}}</span>
             </button>
             <a class="hm-bheader__logo" href="{{@site.url}}/">{{> "components/logo"}}</a>
-            <a class="hm-bheader__title hm-serif" href="{{@site.url}}/blog/">{{t "Jurnal"}} <em>{{t "Kesihatan Lelaki"}}</em></a>
+            <a class="hm-bheader__title hm-serif" href="{{@site.url}}/blog/">{{t "Blog"}} <em>{{t "Kesihatan Lelaki"}}</em></a>
             <div class="hm-bheader__tools">
                 {{> "site/search"}}
                 <button class="hm-icon-btn hm-bheader__search-btn" type="button" aria-controls="hm-search" aria-expanded="false" data-hm-search-open>
@@ -15,7 +15,7 @@
                 </button>
             </div>
         </div>
-        <a class="hm-bheader__title-sm hm-serif" href="{{@site.url}}/blog/">{{t "Jurnal"}} <em>{{t "Kesihatan Lelaki"}}</em></a>
+        <a class="hm-bheader__title-sm hm-serif" href="{{@site.url}}/blog/">{{t "Blog"}} <em>{{t "Kesihatan Lelaki"}}</em></a>
         <nav class="hm-cats" aria-label="{{t "Kategori"}}">
             <a class="{{link_class for="/blog/" class="hm-cats__link"}}" href="{{@site.url}}/blog/">{{t "Semua"}}</a>
             {{#foreach @site.secondary_navigation}}

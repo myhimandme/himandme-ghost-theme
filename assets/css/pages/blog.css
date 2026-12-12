@@ -14,7 +14,8 @@
 
 .hm-lead { display: flex; flex-direction: column; gap: 18px; color: var(--hm-charcoal); }
 .hm-lead:hover { color: var(--hm-charcoal); }
-.hm-lead__img { width: 100%; height: 460px; object-fit: cover; display: block; }
+/* 1.0.3: article thumbnails are 16:9 like the main photos, so the whole photo and the himandme.my badge show */
+.hm-lead__img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; display: block; }
 .hm-lead .hm-kicker { font-size: 12px; }
 .hm-lead__title { font-size: clamp(36px, 4.2vw, 56px); font-weight: 500; line-height: 1.04; letter-spacing: -0.015em; }
 .hm-lead__dek { font-size: 21px; font-style: italic; line-height: 1.45; color: #4A4A4A; max-width: 680px; }
@@ -24,12 +25,11 @@
 /* Cards */
 .hm-card { display: flex; flex-direction: column; gap: 12px; color: var(--hm-charcoal); min-width: 0; }
 .hm-card:hover { color: var(--hm-charcoal); }
-.hm-card__img { width: 100%; height: 240px; object-fit: cover; display: block; }
+.hm-card__img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; display: block; }
 .hm-card__body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .hm-card__title { font-size: 27px; font-weight: 500; line-height: 1.16; }
 .hm-card__excerpt { font-size: 15px; line-height: 1.55; color: var(--hm-text-2); }
 .hm-card__meta { font-size: 13px; color: var(--hm-text-2); }
-.hm-card--second .hm-card__img { height: 190px; }
 .hm-card--second .hm-card__title { font-size: 25px; line-height: 1.18; }
 .hm-bhero__second .hm-card + .hm-card { border-top: 1px solid var(--hm-rule-warm); padding-top: 24px; }
 .hm-bhero__second .hm-card + .hm-card .hm-card__img { display: none; } /* the board's second item has no photo */
@@ -83,10 +83,10 @@
 .hm-guides__titles { display: flex; flex-direction: column; gap: 12px; }
 .hm-guides__title { font-size: 48px; font-weight: 500; line-height: 1.05; }
 .hm-guides__note { font-size: 15px; line-height: 1.6; color: var(--hm-text-on-dark-2); max-width: 420px; }
-.hm-guides__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+.hm-guides__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } /* 1.0.3: one guide keeps a third of the width, not a thin full-width strip */
 .hm-guide { display: flex; flex-direction: column; gap: 16px; color: var(--hm-white); border-top: 1px solid #5A5A5A; padding-top: 24px; }
 .hm-guide:hover { color: var(--hm-white); }
-.hm-guide__img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.hm-guide__img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; display: block; }
 .hm-guide__meta { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: var(--hm-text-on-dark-2); text-transform: uppercase; }
 .hm-guide__title { font-size: 30px; font-weight: 500; line-height: 1.12; }
 .hm-guide__go { font-size: 14px; font-weight: 700; }
@@ -163,7 +163,6 @@
   .hm-bhero { flex-direction: column; flex-wrap: nowrap; gap: 14px; padding-top: 24px; padding-bottom: 40px; }
   .hm-bhero > * { flex: none; } /* the desktop flex-basis widths would become heights in a column */
   .hm-lead { gap: 14px; }
-  .hm-lead__img { height: 260px; }
   .hm-lead .hm-kicker { font-size: 11px; }
   .hm-lead__title { font-size: 34px; line-height: 1.06; letter-spacing: -0.01em; }
   .hm-lead__dek { font-size: 18px; }
@@ -200,7 +199,6 @@
   .hm-feed { grid-template-columns: 1fr; row-gap: 28px; }
   .hm-feed .hm-card { gap: 10px; }
   .hm-feed .hm-card__body { gap: 10px; }
-  .hm-feed .hm-card__img { height: 210px; }
   .hm-feed .hm-card__title { font-size: 23px; line-height: 1.18; }
   .hm-feed .hm-card__meta { font-size: 12px; }
   .hm-feed__nav { flex-direction: column-reverse; align-items: stretch; gap: 16px; margin-top: 0; }
@@ -213,7 +211,6 @@
   .hm-kicker--dark { font-size: 11px; }
   .hm-guides__grid { grid-template-columns: 1fr; gap: 20px; }
   .hm-guide { gap: 12px; padding-top: 18px; }
-  .hm-guide__img { height: 170px; }
   .hm-guide__meta { font-size: 11px; }
   .hm-guide__title { font-size: 24px; line-height: 1.15; }
   .hm-guide__go { display: none; }

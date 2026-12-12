@@ -83,7 +83,7 @@
 .hm-tcard { display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--hm-charcoal); }
 .hm-tcard:hover { color: var(--hm-charcoal); }
 .hm-tcard:hover .hm-tcard__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.hm-tcard__img { width: 100%; height: 220px; object-fit: cover; border-radius: var(--hm-radius-tile); display: block; }
+.hm-tcard__img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: var(--hm-radius-tile); display: block; }
 .hm-tcard__kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: var(--hm-red); text-transform: uppercase; }
 .hm-tcard__title { font-size: 25px; font-weight: 500; line-height: 1.2; }
 .hm-tcard__meta { font-size: 13px; color: var(--hm-text-2); }
@@ -178,7 +178,7 @@
   .hm-bteaser__grid { display: flex; gap: 14px; overflow-x: auto; padding: 0 16px; scroll-padding-inline: 16px; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .hm-bteaser__grid::-webkit-scrollbar { display: none; }
   .hm-tcard { flex: 0 0 270px; gap: 10px; scroll-snap-align: start; }
-  .hm-tcard__img { height: 170px; border-radius: 12px; }
+  .hm-tcard__img { border-radius: 12px; }
   .hm-tcard__title { font-size: 21px; line-height: 1.22; }
   .hm-tcard__meta { display: none; }
 

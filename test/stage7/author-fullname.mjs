@@ -1,6 +1,7 @@
 // Release 1.0.2: theme setting doctor_full_name (owner request, 12 Dec 2026). With it filled in, the author box at the
 // end of an article by the doctor (staff slug dr) shows the full name, in the name and in the "Semua artikel oleh"
-// link; the byline at the top keeps the staff name. Empty: the staff name everywhere. Restores the setting afterwards.
+// link; the byline at the top keeps the staff name. Release 1.0.3: the author page (/blog/penulis/dr/) heading and
+// crumb use it too. Empty: the staff name everywhere. Restores the setting afterwards.
 // LOCAL GHOST ONLY.   GHOST_ADMIN_EMAIL=… GHOST_ADMIN_PASSWORD=… node test/stage7/author-fullname.mjs
 const BASE = (process.env.GHOST_URL || 'http://localhost:2368').replace(/\/$/, '');
 if (!['localhost', '127.0.0.1'].includes(new URL(BASE).hostname)) { console.error('Local Ghost only.'); process.exit(2); }
@@ -29,9 +30,15 @@ try {
   check('F1', 'Author box name shows the full name', box(h).includes(`hm-art__authorbox-name">${FULL}<`), box(h).slice(0, 160));
   check('F2', '"Semua artikel oleh" link shows the full name', box(h).includes(`Semua artikel oleh ${FULL}`));
   check('F3', 'The byline at the top keeps the staff name', h.includes(`<strong>${staff}</strong>`) || head(h).includes(staff), staff);
+  let ap = await (await fetch(`${BASE}/blog/penulis/dr/`)).text();
+  const ahead = (ap.match(/<header class="hm-archive-head[\s\S]*?<\/header>/) || [''])[0];
+  check('F5', 'Author page heading shows the full name (1.0.3)', ahead.includes(`hm-serif">${FULL}</h1>`), ahead.slice(0, 200));
+  check('F6', 'Author page crumb shows the full name (1.0.3)', ahead.includes(`aria-current="page">${FULL}<`));
   await set(''); await new Promise((r) => setTimeout(r, 800));
   h = await (await fetch(`${BASE}/blog/${post.slug}/`)).text();
   check('F4', 'Setting empty: the author box shows the staff name', box(h).includes(`hm-art__authorbox-name">${staff}<`) && !box(h).includes(FULL));
+  ap = await (await fetch(`${BASE}/blog/penulis/dr/`)).text();
+  check('F7', 'Setting empty: the author page heading shows the staff name', ap.includes(`hm-serif">${staff}</h1>`) && !ap.includes(FULL));
 } finally {
   await set(before ? before.value : ''); console.log('✓ restored doctor_full_name');
 }
