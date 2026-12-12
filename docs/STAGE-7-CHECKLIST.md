@@ -184,6 +184,7 @@
 | ID | Enhancement | Trigger | Status |
 |---|---|---|---|
 | FE1 | Multi-author attribution: separate the **article author** from the **medical reviewer** (for example, per-author credentials or a separate reviewer line) | Only if additional authors are introduced | Not started. The current single-author attribution ("Ditulis dan disemak oleh Dr. Imran", one profile, slug `dr`, the existing author box and credentials) stays unchanged (plan §16.8) |
+| FE2 | Author page (`/blog/penulis/dr/`): use the **Doctor full name** setting for the heading and the "Blog / …" crumb, as the end-of-article author box already does (1.0.2). Bylines and cards keep the staff name "Dr Imran" (D6c) | Owner request, 12 Dec 2026: option B chosen, postponed so that it ships with other changes in one release (1.0.3) | Queued for 1.0.3. Not started |
 
 ## 5. Content and test-data exclusion (§3)
 
