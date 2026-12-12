@@ -30,7 +30,7 @@
     "test:stage4": "node test/stage4/run.mjs",
     "test:stage5": "node test/stage5/run.mjs",
     "test:stage6": "node test/stage6/run.mjs",
-    "test:stage7": "node test/stage7/author-archive.mjs && node test/stage7/private-mode.mjs && node test/stage7/llms-markdown.mjs && node test/stage7/redirects.mjs && node test/stage7/menu-links.mjs",
+    "test:stage7": "node test/stage7/author-archive.mjs && node test/stage7/private-mode.mjs && node test/stage7/llms-markdown.mjs && node test/stage7/redirects.mjs && node test/stage7/menu-links.mjs && node test/stage7/author-fullname.mjs",
     "seed:launch": "node scripts/build-launch-seed.mjs",
     "placeholders": "node scripts/check-placeholders.mjs --theme --seed dist/launch-seed.json",
     "release": "npm test && npm run zip && npm run gscan:zip && npm run seed:launch && npm run placeholders && node scripts/check-release.mjs",
@@ -124,6 +124,12 @@
         "type": "boolean",
         "default": true,
         "description": "Show the fee and price tiles on the Disfungsi Ereksi page."
+      },
+      "doctor_full_name": {
+        "type": "text",
+        "default": "",
+        "group": "post",
+        "description": "Full name in the author box at the end of articles (staff slug dr). Empty = staff name."
       },
       "doctor_credentials": {
         "type": "text",
