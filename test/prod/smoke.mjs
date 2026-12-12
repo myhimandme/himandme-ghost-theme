@@ -121,10 +121,13 @@ async function publicChecks() {
   }
   // O28: every #blok post has exactly one author, AUTHOR (public Content API; fails even if a containment route hides a block)
   if (!skipped('ownership')) {
+    // The public Content API key: on the homepage only when Ghost loads Portal (members on); the theme's own search
+    // box always carries it on the blog pages (data-key on .hm-search), so look there too.
     const home = await get('/');
-    const key = (home.body.match(/data-key="([a-f0-9]{26})"/) || [])[1];
-    const api = ((home.body.match(/data-api="([^"]+)"/) || [])[1] || `${BASE}/ghost/api/content/`).replace(/\/?$/, '/');
-    if (!key) check('ownership', 'O1', 'Content API key found on the homepage', false, 'no data-key attribute');
+    const blog = await get('/blog/');
+    const key = (home.body.match(/data-key="([a-f0-9]{26})"/) || blog.body.match(/data-key="([a-f0-9]{26})"/) || [])[1];
+    const api = `${BASE}/ghost/api/content/`;
+    if (!key) check('ownership', 'O1', 'Content API key found on the homepage or /blog/', false, 'no data-key attribute');
     else {
       const r = await fetch(`${api}posts/?key=${key}&filter=${encodeURIComponent('tag:hash-blok')}&include=authors&fields=slug&limit=all`);
       const posts = r.ok ? (await r.json()).posts : [];
